@@ -1,3 +1,3 @@
 # How to contibute
-*[[List of not very satisfying parts in the Cosmocode]]
+* [[List of not very satisfying parts in the Cosmocode]]
 
