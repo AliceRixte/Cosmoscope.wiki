@@ -29,7 +29,6 @@ circle1{
   pos.x += cos(OM1/t)*R1;
   pos.y += sin(OM1/t)*R1;
   circle2;
-  draw = 1;
 }
 
 circle2{
