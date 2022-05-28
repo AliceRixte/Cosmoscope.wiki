@@ -1,6 +1,6 @@
 Drawing a circle  of radius 0.5 of 100 points 
 
-`` 
+````
 time{
   t = time[-1].t
   circle;
@@ -13,4 +13,4 @@ circle{
   pos.th = t / 100;
   draw = 1;
 }
-``
+````
