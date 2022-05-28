@@ -24,16 +24,22 @@ time{
   t += 1/RES
 }
 
+polar{
+  pos.x += cos(pos.th) * pos.r;
+  pos.y += sin(pos.th) * pos.r;
+}
 
 circle1{
-  pos.x += cos(OM1*t)*R1;
-  pos.y += sin(OM1*t)*R1;
+  pos.r = R1;
+  pos.th = OM1;
+  polar;
   circle2;
 }
 
 circle2{
-  pos.x += cos(OM2/t)*R2;
-  pos.y += sin(OM2/t)*R2;
+  pos.r = R2;
+  pos.th = OM2;
+  polar;
   draw = 1;
 }
 
