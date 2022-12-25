@@ -19,7 +19,8 @@ https://cmake.org/
 3. Download SDL2 devel version : https://github.com/libsdl-org/SDL/releases/
 4. Extract inside `VCLibs` folder.
 5. Create a file called "sdl-config.cmake" containing the follow code : 
-`set(SDL2_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/include")
+```
+set(SDL2_INCLUDE_DIRS "${CMAKE_CURRENT_LIST_DIR}/include")
 
 # Support both 32 and 64 bit builds
 if (${CMAKE_SIZEOF_VOID_P} MATCHES 8)
@@ -29,4 +30,4 @@ else ()
 endif ()
 
 string(STRIP "${SDL2_LIBRARIES}" SDL2_LIBRARIES)
-`
+```
